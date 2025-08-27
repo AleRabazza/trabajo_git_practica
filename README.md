@@ -2,24 +2,26 @@
 
 este texto es para un ejercicio de git.
 
-La tecnología ha transformado cada aspecto de nuestras vidas a un ritmo sin precedentes. Desde la invención de la imprenta hasta la revolución 
-digital, cada salto tecnológico ha redefinido la forma en que nos comunicamos, trabajamos y vivimos. Hoy, herramientas como la inteligencia 
-artificial, el aprendizaje automático y la computación en la nube no son solo conceptos futuristas, sino pilares fundamentales que impulsan la 
-innovación en casi todas las industrias, desde la medicina y la educación hasta el entretenimiento y el transporte.
+Nuestra era se define por la incesante aceleración de la tecnología, un motor de cambio que ha reestructurado por completo nuestra sociedad.
+Cada avance, desde los primeros ordenadores hasta la ubicuidad de los smartphones, ha remodelado la interacción humana, el trabajo y la vida
+cotidiana. Actualmente, tecnologías de vanguardia como la inteligencia artificial, las redes de datos masivos y la computación en la nube han 
+dejado de ser meras ideas para convertirse en cimientos que impulsan la evolución en todos los sectores, desde la salud y la educación hasta 
+los negocios y el ocio.
 
-El acceso a la información es otro de los grandes logros de esta era. Internet ha democratizado el conocimiento, permitiendo que miles de millones 
-de personas se conecten y compartan ideas instantáneamente. Esta interconexión global ha dado lugar a nuevas formas de colaboración, creando 
-comunidades de aprendizaje y desarrollo que trascienden las barreras geográficas. Sin embargo, este flujo constante de datos también presenta 
-desafíos, como la necesidad de discernir entre información veraz y desinformación.
+Uno de los mayores logros de este panorama digital es la vasta democratización del conocimiento. Gracias a Internet, una red de alcance global, 
+miles de millones de personas pueden compartir y acceder a información casi al instante. Esta conectividad sin precedentes ha fomentado el 
+surgimiento de nuevas formas de colaboración y de comunidades que superan las fronteras geográficas. No obstante, esta abundancia de información
+también trae consigo el reto de navegar a través de un inmenso volumen de datos, lo que hace vital la capacidad de distinguir entre lo verdadero 
+y lo falso.
 
-A pesar de sus beneficios, la rápida adopción tecnológica también plantea importantes debates éticos y sociales. La privacidad de los datos,
-la seguridad cibernética y el impacto de la automatización en el empleo son temas que requieren una cuidadosa consideración. Es crucial que, a 
-medida que avanzamos, desarrollemos marcos regulatorios y éticos que garanticen que la tecnología se utilice para el bien común, promoviendo la 
-equidad y evitando el riesgo de nuevas divisiones sociales.
+Paralelamente a sus innumerables ventajas, la vertiginosa adopción de nuevas tecnologías nos obliga a enfrentar dilemas éticos y sociales. 
+Cuestiones como la protección de la privacidad, la ciberseguridad y el efecto de la automatización en el mercado laboral son de vital importancia.
+A medida que continuamos innovando, se vuelve indispensable establecer marcos normativos y éticos robustos que aseguren que la tecnología se emplee 
+para beneficiar a la sociedad en su conjunto, promoviendo un futuro más equitativo y evitando la creación de nuevas brechas.
 
-En conclusión, la tecnología es una fuerza imparable que moldea nuestro presente y futuro. Su potencial para resolver problemas complejos y 
-mejorar la calidad de vida es inmenso, pero su verdadero valor reside en cómo la aplicamos. Al fomentar la educación digital, promover la 
-transparencia y priorizar la ética en su desarrollo, podemos asegurar que la tecnología continúe siendo una herramienta poderosa para construir 
-un mundo más conectado, justo y próspero para todos.
+En definitiva, la tecnología es una fuerza imparable que configura el presente y el futuro de la humanidad. Su potencial para resolver los problemas 
+más complejos y mejorar la vida es extraordinario, aunque su verdadero valor se determina por la manera en que la empleamos. Al invertir en la 
+alfabetización digital, fomentar la transparencia y poner la ética en primer plano durante su desarrollo, podemos garantizar que la tecnología 
+sea una herramienta constructiva para edificar un mundo más conectado, justo y próspero para todos.
 
 Alejandra Rabazza.
