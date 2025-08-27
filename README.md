@@ -21,3 +21,5 @@ En conclusión, la tecnología es una fuerza imparable que moldea nuestro presente
 mejorar la calidad de vida es inmenso, pero su verdadero valor reside en cómo la aplicamos. Al fomentar la educación digital, promover la 
 transparencia y priorizar la ética en su desarrollo, podemos asegurar que la tecnología continúe siendo una herramienta poderosa para construir 
 un mundo más conectado, justo y próspero para todos.
+
+Alejandra Rabazza.
